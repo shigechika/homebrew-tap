@@ -3,15 +3,15 @@ class McpStdio < Formula
 
   desc "Stdio-to-HTTP relay for MCP servers"
   homepage "https://github.com/shigechika/mcp-stdio"
-  url "https://files.pythonhosted.org/packages/b5/7b/0c5b9535c8eba57026ae1eccffd4804031f0e1a510f4cd234a5e17734937/mcp_stdio-0.45.2.tar.gz"
-  sha256 "b45575638764f2ffd1ba88a5df4aab883f71bc7cf0f4f07279da2de739f952e8"
+  url "https://files.pythonhosted.org/packages/96/4a/75b6772104e86890c9c107f14384413017abfa22e44eb22040df1eebd9fe/mcp_stdio-0.46.0.tar.gz"
+  sha256 "c39a12734ea6d52e9a7143409fe45a86e12e3f7cb97f1f3f2d4530109f43cd98"
   license "MIT"
 
   depends_on "python@3.13"
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a9/d2/f4d173e22df740bc37b1db102b386ba719b66e95b0f0d751f556b387e6d2/anyio-4.15.1.tar.gz"
-    sha256 "9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94"
+    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
+    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
   end
 
   resource "certifi" do

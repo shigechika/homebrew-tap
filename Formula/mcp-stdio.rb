@@ -3,8 +3,8 @@ class McpStdio < Formula
 
   desc "Stdio-to-HTTP relay for MCP servers"
   homepage "https://github.com/shigechika/mcp-stdio"
-  url "https://files.pythonhosted.org/packages/96/4a/75b6772104e86890c9c107f14384413017abfa22e44eb22040df1eebd9fe/mcp_stdio-0.46.0.tar.gz"
-  sha256 "c39a12734ea6d52e9a7143409fe45a86e12e3f7cb97f1f3f2d4530109f43cd98"
+  url "https://files.pythonhosted.org/packages/0e/c7/84f6559f5dc298f91c867a0dcd3592b8991228e324e5fd49ff232cf0dad3/mcp_stdio-0.46.1.tar.gz"
+  sha256 "424f1c418922824bbcf75e7a44afc556fe01a865b6e5a0252cc7b651eeb55ce1"
   license "MIT"
 
   depends_on "python@3.13"
@@ -15,8 +15,8 @@ class McpStdio < Formula
   end
 
   resource "certifi" do
-    url "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz"
-    sha256 "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
+    url "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
+    sha256 "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
   end
 
   resource "h11" do
@@ -30,8 +30,8 @@ class McpStdio < Formula
   end
 
   resource "httpx" do
-    url "https://files.pythonhosted.org/packages/b1/df/48c586a5fe32a0f01324ee087459e112ebb7224f646c0b5023f5e79e9956/httpx-0.28.1.tar.gz"
-    sha256 "75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc"
+    url "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz"
+    sha256 "700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593"
   end
 
   resource "idna" do

@@ -1,28 +1,28 @@
 class GwsMcp < Formula
   desc "Google Workspace CLI with MCP server support"
   homepage "https://github.com/shigechika/gws-mcp"
-  version "0.22.5-mcp.40"
+  version "0.22.5-mcp.41"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.40/gws-mcp-0.22.5-mcp.40-macos-arm64.tar.gz"
-      sha256 "cd23a66ff0e724dc40246290f1f1085b01d9876e5682134001e4bad067a182f4"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-macos-arm64.tar.gz"
+      sha256 "59238636557a7c324d454a3a31175c2c03932341d4cfb49d526d160239571c1e"
     end
     on_intel do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.40/gws-mcp-0.22.5-mcp.40-macos-amd64.tar.gz"
-      sha256 "102f1c4dcdb73d9d7e5949273d70ee95027b6642b8895cad18cdd7aadc147cb2"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-macos-amd64.tar.gz"
+      sha256 "04b582edca180d7fdcd22c117abe159ff89a8c909975a9f5cde1a4e9343bfd71"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.40/gws-mcp-0.22.5-mcp.40-linux-arm64.tar.gz"
-      sha256 "5a24802d4d2e5e056515cd9eff20e77316edef196871c2e10df52cd3cdf3eb43"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-linux-arm64.tar.gz"
+      sha256 "d7647799576938951ba5cc50f59db9e3da11943508f4824d399be8ccb29b549d"
     end
     on_intel do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.40/gws-mcp-0.22.5-mcp.40-linux-amd64.tar.gz"
-      sha256 "897e181166404bae40ae9f84d6b3e7726870b71a75dacef62d835913b84e9f31"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-linux-amd64.tar.gz"
+      sha256 "49fabe10028a30b8d363609911f6468b04d36b8a8d5c7ba05048cee3d31f5828"
     end
   end
 

@@ -1,28 +1,28 @@
 class GwsMcp < Formula
   desc "Google Workspace CLI with MCP server support"
   homepage "https://github.com/shigechika/gws-mcp"
-  version "0.22.5-mcp.41"
+  version "0.22.5-mcp.42"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-macos-arm64.tar.gz"
-      sha256 "59238636557a7c324d454a3a31175c2c03932341d4cfb49d526d160239571c1e"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.42/gws-mcp-0.22.5-mcp.42-macos-arm64.tar.gz"
+      sha256 "54076764dbdb5d447353d0fc62ec1d2d1b865edbf4305821c07233cf66a40979"
     end
     on_intel do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-macos-amd64.tar.gz"
-      sha256 "04b582edca180d7fdcd22c117abe159ff89a8c909975a9f5cde1a4e9343bfd71"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.42/gws-mcp-0.22.5-mcp.42-macos-amd64.tar.gz"
+      sha256 "c6aeeee4fd2e0db4cc6e2d0d87fd71a2e5235136c4f3dae79d10dc4b195ef103"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-linux-arm64.tar.gz"
-      sha256 "d7647799576938951ba5cc50f59db9e3da11943508f4824d399be8ccb29b549d"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.42/gws-mcp-0.22.5-mcp.42-linux-arm64.tar.gz"
+      sha256 "f5d12e2db3987d86a7dfd7165b8973f84024c25e8d72f62ec3647cd53a7d3c75"
     end
     on_intel do
-      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.41/gws-mcp-0.22.5-mcp.41-linux-amd64.tar.gz"
-      sha256 "49fabe10028a30b8d363609911f6468b04d36b8a8d5c7ba05048cee3d31f5828"
+      url "https://github.com/shigechika/gws-mcp/releases/download/fork%2Fv0.22.5-mcp.42/gws-mcp-0.22.5-mcp.42-linux-amd64.tar.gz"
+      sha256 "1361822a35687626402ea8fa7b259271283edc766471c4c62520b80da9e5a7fd"
     end
   end
 

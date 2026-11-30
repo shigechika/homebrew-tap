@@ -3,8 +3,8 @@ class McpStdio < Formula
 
   desc "Stdio-to-HTTP relay for MCP servers"
   homepage "https://github.com/shigechika/mcp-stdio"
-  url "https://files.pythonhosted.org/packages/08/b3/073986dcc90b54584433370799b4f4b96323d89d5542d5eb5f24beb50aa7/mcp_stdio-0.46.5.tar.gz"
-  sha256 "4dd6390e5273d69ee3b53d7f4596d278e1c66948bc0b9d6fc1cc9daf9ba6e5c2"
+  url "https://files.pythonhosted.org/packages/4a/98/dba8e3ca82abc7b3af1dadde01103e9c3067a1f0b7ac77611fbb04a59395/mcp_stdio-0.46.7.tar.gz"
+  sha256 "dcab4ada24cdbba4941c2ecf012ccddd3402726dbb5af290964e767cde5c51d7"
   license "MIT"
 
   depends_on "python@3.13"

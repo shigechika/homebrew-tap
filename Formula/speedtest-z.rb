@@ -3,8 +3,8 @@ class SpeedtestZ < Formula
 
   desc "Automated speed test across 8 major sites with Zabbix integration"
   homepage "https://github.com/shigechika/speedtest-z"
-  url "https://files.pythonhosted.org/packages/e2/bc/59078017e000b87a43e4e497e6eb319502c844148dbe70b19f791fd8e50f/speedtest_z-0.17.1.tar.gz"
-  sha256 "472220208a722e529ea84b38f2faffe7f927161efa74f577d5d005c35bf0e57c"
+  url "https://files.pythonhosted.org/packages/d1/66/aa7205cb232c81bab4b5205e684b8284415db9380963994865b0494f2431/speedtest_z-0.17.2.tar.gz"
+  sha256 "91dde4f1389f1e4a6479bbdc0ccd79b8bd21abb8eb8643fb4d1334a8da48f6cc"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -18,8 +18,8 @@ class SpeedtestZ < Formula
   end
 
   resource "certifi" do
-    url "https://files.pythonhosted.org/packages/fd/11/b524cbd9bbdaca58608e4cf4053fd463417549e1959fa8d3aa18319f9555/certifi-2026.10.23.tar.gz"
-    sha256 "a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd"
+    url "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz"
+    sha256 "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
   end
 
   resource "cffi" do
@@ -68,8 +68,8 @@ class SpeedtestZ < Formula
   end
 
   resource "selenium" do
-    url "https://files.pythonhosted.org/packages/96/07/d9a9ca4bbcfaad6e07e8034ccd719ef42032ab25a421fb9171baad4ed734/selenium-4.52.0.tar.gz"
-    sha256 "40f423c598cc85390c403ef626c9d3457c1ae834d4cf1f38637ebba3cb6f0d7a"
+    url "https://files.pythonhosted.org/packages/61/85/0afee315a9a53d7214f2e00d16386874504847a15e8d7de31ea5ed17146f/selenium-4.54.0.tar.gz"
+    sha256 "ed5ad5a8c77372ac824ed736ac627d02f41c5bf38be33467f15aaf5a4e038888"
   end
 
   resource "sniffio" do
